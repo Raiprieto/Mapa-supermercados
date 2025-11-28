@@ -1,0 +1,2430 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d1e55d5adcb7417390fd9090c0da04cf {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d1e55d5adcb7417390fd9090c0da04cf" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d1e55d5adcb7417390fd9090c0da04cf = L.map(
+                "map_d1e55d5adcb7417390fd9090c0da04cf",
+                {
+                    center: [38.919273392829304, -77.02582602975413],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2c67bdfd387bab22c127e70a301c5bd9 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2c67bdfd387bab22c127e70a301c5bd9.addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+            var circle_marker_56cb8cbcbbfa956fa85490571df91688 = L.circleMarker(
+                [38.98445529888658, -77.0269805790129],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_6fbbbe9a804f65f2d6140cba35ae5734 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_79ef0d335dade6cd38da64e8ed74a587 = $(`<div id="html_79ef0d335dade6cd38da64e8ed74a587" style="width: 100.0%; height: 100.0%;">Tienda: Target <br>Cluster: 4</div>`)[0];
+                popup_6fbbbe9a804f65f2d6140cba35ae5734.setContent(html_79ef0d335dade6cd38da64e8ed74a587);
+            
+        
+
+        circle_marker_56cb8cbcbbfa956fa85490571df91688.bindPopup(popup_6fbbbe9a804f65f2d6140cba35ae5734)
+        ;
+
+        
+    
+    
+            var circle_marker_a00a8ec21ab13c80984b4426ff6dc15b = L.circleMarker(
+                [38.98346370182273, -77.02606575460844],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_1b7020c304bf5722d49b46e6ffe37a25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea0d1a6e6ff6ad9feaee1f48f23d9683 = $(`<div id="html_ea0d1a6e6ff6ad9feaee1f48f23d9683" style="width: 100.0%; height: 100.0%;">Tienda: International Progresso Market<br>Cluster: 4</div>`)[0];
+                popup_1b7020c304bf5722d49b46e6ffe37a25.setContent(html_ea0d1a6e6ff6ad9feaee1f48f23d9683);
+            
+        
+
+        circle_marker_a00a8ec21ab13c80984b4426ff6dc15b.bindPopup(popup_1b7020c304bf5722d49b46e6ffe37a25)
+        ;
+
+        
+    
+    
+            var circle_marker_88fd3ae879a82359e22c86ecea547ee7 = L.circleMarker(
+                [38.96777123500418, -77.02779827340463],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_854f353f14528db9216a97e947d583d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28442bc0dbd40f487939ab91366a34de = $(`<div id="html_28442bc0dbd40f487939ab91366a34de" style="width: 100.0%; height: 100.0%;">Tienda: Jocelyn’s Market <br>Cluster: 4</div>`)[0];
+                popup_854f353f14528db9216a97e947d583d5.setContent(html_28442bc0dbd40f487939ab91366a34de);
+            
+        
+
+        circle_marker_88fd3ae879a82359e22c86ecea547ee7.bindPopup(popup_854f353f14528db9216a97e947d583d5)
+        ;
+
+        
+    
+    
+            var circle_marker_c6f3581e988af813612b28ce81e11101 = L.circleMarker(
+                [38.96555324028619, -77.0764593007974],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_404e581092a5feecf82b0064183341e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e362151f17b7e9b77e6f5976acc93e7b = $(`<div id="html_e362151f17b7e9b77e6f5976acc93e7b" style="width: 100.0%; height: 100.0%;">Tienda: Magruder's<br>Cluster: 3</div>`)[0];
+                popup_404e581092a5feecf82b0064183341e4.setContent(html_e362151f17b7e9b77e6f5976acc93e7b);
+            
+        
+
+        circle_marker_c6f3581e988af813612b28ce81e11101.bindPopup(popup_404e581092a5feecf82b0064183341e4)
+        ;
+
+        
+    
+    
+            var circle_marker_b00efeb06b4a009f3cc304da5ec6dd62 = L.circleMarker(
+                [38.96460071978334, -77.07490966531478],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_7a55b5558f5cb8a7b0a9a23812150f0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_059c908369a9711fea8dcee58015d9b7 = $(`<div id="html_059c908369a9711fea8dcee58015d9b7" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 3</div>`)[0];
+                popup_7a55b5558f5cb8a7b0a9a23812150f0a.setContent(html_059c908369a9711fea8dcee58015d9b7);
+            
+        
+
+        circle_marker_b00efeb06b4a009f3cc304da5ec6dd62.bindPopup(popup_7a55b5558f5cb8a7b0a9a23812150f0a)
+        ;
+
+        
+    
+    
+            var circle_marker_08d9e56a80904e2c42e76f9f82b7ac41 = L.circleMarker(
+                [38.962078321939025, -77.0272851396928],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_3142332f8e392d1c654174ffc26e4880 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a34c1b5aaf2266ee57303249f693f20d = $(`<div id="html_a34c1b5aaf2266ee57303249f693f20d" style="width: 100.0%; height: 100.0%;">Tienda: Walmart Supercenter<br>Cluster: 4</div>`)[0];
+                popup_3142332f8e392d1c654174ffc26e4880.setContent(html_a34c1b5aaf2266ee57303249f693f20d);
+            
+        
+
+        circle_marker_08d9e56a80904e2c42e76f9f82b7ac41.bindPopup(popup_3142332f8e392d1c654174ffc26e4880)
+        ;
+
+        
+    
+    
+            var circle_marker_87d67bf0fcd46d66aca15daeb87d4020 = L.circleMarker(
+                [38.95797669309216, -77.00214446812893],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_2f79f35c9238ad2f3fde1634788b2e98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fcef0c26baae1a645a705f081ad7804 = $(`<div id="html_3fcef0c26baae1a645a705f081ad7804" style="width: 100.0%; height: 100.0%;">Tienda: Walmart Supercenter<br>Cluster: 4</div>`)[0];
+                popup_2f79f35c9238ad2f3fde1634788b2e98.setContent(html_3fcef0c26baae1a645a705f081ad7804);
+            
+        
+
+        circle_marker_87d67bf0fcd46d66aca15daeb87d4020.bindPopup(popup_2f79f35c9238ad2f3fde1634788b2e98)
+        ;
+
+        
+    
+    
+            var circle_marker_f710ca0cb4c2edb27d3b7988cea6140c = L.circleMarker(
+                [38.95660425176426, -77.02131788768959],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_b107bc2f2178808618a84591f5b138a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3846e78eba903c1279987b03dbade6e2 = $(`<div id="html_3846e78eba903c1279987b03dbade6e2" style="width: 100.0%; height: 100.0%;">Tienda: Tropimart International Foods<br>Cluster: 4</div>`)[0];
+                popup_b107bc2f2178808618a84591f5b138a2.setContent(html_3846e78eba903c1279987b03dbade6e2);
+            
+        
+
+        circle_marker_f710ca0cb4c2edb27d3b7988cea6140c.bindPopup(popup_b107bc2f2178808618a84591f5b138a2)
+        ;
+
+        
+    
+    
+            var circle_marker_b594966008754020275829e68285f2ff = L.circleMarker(
+                [38.95630298829647, -77.08386082768219],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_e8cdd60cc796db5f98249f49307da909 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_815b19646bd90cbbbc7f098e1f328333 = $(`<div id="html_815b19646bd90cbbbc7f098e1f328333" style="width: 100.0%; height: 100.0%;">Tienda: Rodman’s <br>Cluster: 3</div>`)[0];
+                popup_e8cdd60cc796db5f98249f49307da909.setContent(html_815b19646bd90cbbbc7f098e1f328333);
+            
+        
+
+        circle_marker_b594966008754020275829e68285f2ff.bindPopup(popup_e8cdd60cc796db5f98249f49307da909)
+        ;
+
+        
+    
+    
+            var circle_marker_e688ddd4c5f7352ab4473f51a95c3d2a = L.circleMarker(
+                [38.95135804157581, -77.0123928349029],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_bcdc77bb8b5e217c7e05454dd8abbe3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_140533e94993caae58b7dc3f068b7c95 = $(`<div id="html_140533e94993caae58b7dc3f068b7c95" style="width: 100.0%; height: 100.0%;">Tienda: Avenue Supermarket<br>Cluster: 4</div>`)[0];
+                popup_bcdc77bb8b5e217c7e05454dd8abbe3b.setContent(html_140533e94993caae58b7dc3f068b7c95);
+            
+        
+
+        circle_marker_e688ddd4c5f7352ab4473f51a95c3d2a.bindPopup(popup_bcdc77bb8b5e217c7e05454dd8abbe3b)
+        ;
+
+        
+    
+    
+            var circle_marker_e6e4c89571a476c32c70e19557e6c460 = L.circleMarker(
+                [38.949108887229904, -77.07921470836415],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_2989b4c4667d27957a01085e89dd6829 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ede8c39033a3bebee29dbe275ea1472 = $(`<div id="html_1ede8c39033a3bebee29dbe275ea1472" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 3</div>`)[0];
+                popup_2989b4c4667d27957a01085e89dd6829.setContent(html_1ede8c39033a3bebee29dbe275ea1472);
+            
+        
+
+        circle_marker_e6e4c89571a476c32c70e19557e6c460.bindPopup(popup_2989b4c4667d27957a01085e89dd6829)
+        ;
+
+        
+    
+    
+            var circle_marker_fbf66873d5b2158fe3c17b4517446883 = L.circleMarker(
+                [38.9485365777595, -77.08055249629902],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_5c84d4c888e6afdb72b48c0262ea4e74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_157376b593c6193bb0964f2956369382 = $(`<div id="html_157376b593c6193bb0964f2956369382" style="width: 100.0%; height: 100.0%;">Tienda: Target <br>Cluster: 3</div>`)[0];
+                popup_5c84d4c888e6afdb72b48c0262ea4e74.setContent(html_157376b593c6193bb0964f2956369382);
+            
+        
+
+        circle_marker_fbf66873d5b2158fe3c17b4517446883.bindPopup(popup_5c84d4c888e6afdb72b48c0262ea4e74)
+        ;
+
+        
+    
+    
+            var circle_marker_38e88246080a163c2679ff7661802855 = L.circleMarker(
+                [38.94572155159999, -77.09575911175843],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_61bfeda109ff96a4016ad00d78932f76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90abc1161d207592df009f60990e3d16 = $(`<div id="html_90abc1161d207592df009f60990e3d16" style="width: 100.0%; height: 100.0%;">Tienda: Wagshal’s Market <br>Cluster: 3</div>`)[0];
+                popup_61bfeda109ff96a4016ad00d78932f76.setContent(html_90abc1161d207592df009f60990e3d16);
+            
+        
+
+        circle_marker_38e88246080a163c2679ff7661802855.bindPopup(popup_61bfeda109ff96a4016ad00d78932f76)
+        ;
+
+        
+    
+    
+            var circle_marker_c9e762fb2f89e90052251afb45e809d1 = L.circleMarker(
+                [38.94450677593536, -77.06317251045735],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_83e9dfa499ab7e0909d85a9aa0ca7bd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c81b997a3c23715d53a001a38e47b7e3 = $(`<div id="html_c81b997a3c23715d53a001a38e47b7e3" style="width: 100.0%; height: 100.0%;">Tienda: Giant<br>Cluster: 3</div>`)[0];
+                popup_83e9dfa499ab7e0909d85a9aa0ca7bd6.setContent(html_c81b997a3c23715d53a001a38e47b7e3);
+            
+        
+
+        circle_marker_c9e762fb2f89e90052251afb45e809d1.bindPopup(popup_83e9dfa499ab7e0909d85a9aa0ca7bd6)
+        ;
+
+        
+    
+    
+            var circle_marker_648a5d4a17c2987cd0c168a576950f6f = L.circleMarker(
+                [38.94103647207613, -77.02552897075412],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_83129aa2b12925ce21b0e20385baddda = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ecdde72307435233c6733f67e56edcf = $(`<div id="html_9ecdde72307435233c6733f67e56edcf" style="width: 100.0%; height: 100.0%;">Tienda: Yes! Organic<br>Cluster: 1</div>`)[0];
+                popup_83129aa2b12925ce21b0e20385baddda.setContent(html_9ecdde72307435233c6733f67e56edcf);
+            
+        
+
+        circle_marker_648a5d4a17c2987cd0c168a576950f6f.bindPopup(popup_83129aa2b12925ce21b0e20385baddda)
+        ;
+
+        
+    
+    
+            var circle_marker_7f9fe4f70f0fd9c279c15b4bdec0265e = L.circleMarker(
+                [38.93944688026949, -77.0330336144517],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_e67a7db247ed8243d9c1ba6174632c09 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9169c8093ebe3e3299c6a2544633ac77 = $(`<div id="html_9169c8093ebe3e3299c6a2544633ac77" style="width: 100.0%; height: 100.0%;">Tienda: Morazan Grocery Store<br>Cluster: 1</div>`)[0];
+                popup_e67a7db247ed8243d9c1ba6174632c09.setContent(html_9169c8093ebe3e3299c6a2544633ac77);
+            
+        
+
+        circle_marker_7f9fe4f70f0fd9c279c15b4bdec0265e.bindPopup(popup_e67a7db247ed8243d9c1ba6174632c09)
+        ;
+
+        
+    
+    
+            var circle_marker_4d402aa0ab3a60f0d837fbc5b3feecca = L.circleMarker(
+                [38.936824244908216, -76.990397442066],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_867ebe89cda3ed7b9e59e8a70dee0069 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_826c19bd28c72234c87831bbed087d47 = $(`<div id="html_826c19bd28c72234c87831bbed087d47" style="width: 100.0%; height: 100.0%;">Tienda: Yes! Organic<br>Cluster: 0</div>`)[0];
+                popup_867ebe89cda3ed7b9e59e8a70dee0069.setContent(html_826c19bd28c72234c87831bbed087d47);
+            
+        
+
+        circle_marker_4d402aa0ab3a60f0d837fbc5b3feecca.bindPopup(popup_867ebe89cda3ed7b9e59e8a70dee0069)
+        ;
+
+        
+    
+    
+            var circle_marker_7f01556569ddfde74ff0f0b5b933a8df = L.circleMarker(
+                [38.93585941366032, -77.0580161995249],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_9af0cbff7f51c8ddeacf38a67ec6bec9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_507a575ad4e5ac007ed6dbe58065c30b = $(`<div id="html_507a575ad4e5ac007ed6dbe58065c30b" style="width: 100.0%; height: 100.0%;">Tienda: Target <br>Cluster: 3</div>`)[0];
+                popup_9af0cbff7f51c8ddeacf38a67ec6bec9.setContent(html_507a575ad4e5ac007ed6dbe58065c30b);
+            
+        
+
+        circle_marker_7f01556569ddfde74ff0f0b5b933a8df.bindPopup(popup_9af0cbff7f51c8ddeacf38a67ec6bec9)
+        ;
+
+        
+    
+    
+            var circle_marker_1587ad96514a432dfa438a5758c4fdb7 = L.circleMarker(
+                [38.935242769363896, -77.0578868641251],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_36e70e1203d74003850c028f4cb087aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ab224f9a956e777645e0c5382a2ef9e = $(`<div id="html_5ab224f9a956e777645e0c5382a2ef9e" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 3</div>`)[0];
+                popup_36e70e1203d74003850c028f4cb087aa.setContent(html_5ab224f9a956e777645e0c5382a2ef9e);
+            
+        
+
+        circle_marker_1587ad96514a432dfa438a5758c4fdb7.bindPopup(popup_36e70e1203d74003850c028f4cb087aa)
+        ;
+
+        
+    
+    
+            var circle_marker_46b36fd59257c0c10006c87a0298a767 = L.circleMarker(
+                [38.93516642663929, -77.05779049421417],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_12d75aace97ab79ecdc41e32f6864de1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_196075fc2d0cbe2a21359bef75bf7e91 = $(`<div id="html_196075fc2d0cbe2a21359bef75bf7e91" style="width: 100.0%; height: 100.0%;">Tienda: Yes! Organic<br>Cluster: 3</div>`)[0];
+                popup_12d75aace97ab79ecdc41e32f6864de1.setContent(html_196075fc2d0cbe2a21359bef75bf7e91);
+            
+        
+
+        circle_marker_46b36fd59257c0c10006c87a0298a767.bindPopup(popup_12d75aace97ab79ecdc41e32f6864de1)
+        ;
+
+        
+    
+    
+            var circle_marker_296a5aac8605abc015f1cce8678b26dc = L.circleMarker(
+                [38.93435149372009, -77.07299916212477],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_22cdb09d1f6137d686483b1764531af1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e03a5e1ee1c411bb20b9d5ac6f8648c5 = $(`<div id="html_e03a5e1ee1c411bb20b9d5ac6f8648c5" style="width: 100.0%; height: 100.0%;">Tienda: Giant<br>Cluster: 3</div>`)[0];
+                popup_22cdb09d1f6137d686483b1764531af1.setContent(html_e03a5e1ee1c411bb20b9d5ac6f8648c5);
+            
+        
+
+        circle_marker_296a5aac8605abc015f1cce8678b26dc.bindPopup(popup_22cdb09d1f6137d686483b1764531af1)
+        ;
+
+        
+    
+    
+            var circle_marker_b63eca18242109fc84eb37a17ba33a72 = L.circleMarker(
+                [38.935899001981454, -77.03308350447402],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_c81d41e54d0581c71df970cf98e44af0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78ff6af02d9390dc62f7cedf3c08a79b = $(`<div id="html_78ff6af02d9390dc62f7cedf3c08a79b" style="width: 100.0%; height: 100.0%;">Tienda: Panam Grocery<br>Cluster: 1</div>`)[0];
+                popup_c81d41e54d0581c71df970cf98e44af0.setContent(html_78ff6af02d9390dc62f7cedf3c08a79b);
+            
+        
+
+        circle_marker_b63eca18242109fc84eb37a17ba33a72.bindPopup(popup_c81d41e54d0581c71df970cf98e44af0)
+        ;
+
+        
+    
+    
+            var circle_marker_8e0339d3dc228e244abf418520fe39e3 = L.circleMarker(
+                [38.93082173909143, -77.03192369024724],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_2e3aaf6346c88a039d625f518021f854 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2f6a855b9d3c1fdfe54fa02156a6c10 = $(`<div id="html_d2f6a855b9d3c1fdfe54fa02156a6c10" style="width: 100.0%; height: 100.0%;">Tienda: Giant<br>Cluster: 1</div>`)[0];
+                popup_2e3aaf6346c88a039d625f518021f854.setContent(html_d2f6a855b9d3c1fdfe54fa02156a6c10);
+            
+        
+
+        circle_marker_8e0339d3dc228e244abf418520fe39e3.bindPopup(popup_2e3aaf6346c88a039d625f518021f854)
+        ;
+
+        
+    
+    
+            var circle_marker_849cdd83f28d4a5027b909014c7eec9e = L.circleMarker(
+                [38.93020537550056, -77.03827261674164],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_554ba3f0b6399abddb96ff91505ea1bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_062825c253cebff3104464a57ceb8fcb = $(`<div id="html_062825c253cebff3104464a57ceb8fcb" style="width: 100.0%; height: 100.0%;">Tienda: El Progreso Market<br>Cluster: 1</div>`)[0];
+                popup_554ba3f0b6399abddb96ff91505ea1bc.setContent(html_062825c253cebff3104464a57ceb8fcb);
+            
+        
+
+        circle_marker_849cdd83f28d4a5027b909014c7eec9e.bindPopup(popup_554ba3f0b6399abddb96ff91505ea1bc)
+        ;
+
+        
+    
+    
+            var circle_marker_90bd1025770eeef7f10cd922da9db975 = L.circleMarker(
+                [38.92945097121797, -76.97481915156214],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_7ada291ec7a4c7d5605d099fad738fa3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afc53b5ed5f5eb4c0a8baae35ce048bc = $(`<div id="html_afc53b5ed5f5eb4c0a8baae35ce048bc" style="width: 100.0%; height: 100.0%;">Tienda: Good Food Markets<br>Cluster: 0</div>`)[0];
+                popup_7ada291ec7a4c7d5605d099fad738fa3.setContent(html_afc53b5ed5f5eb4c0a8baae35ce048bc);
+            
+        
+
+        circle_marker_90bd1025770eeef7f10cd922da9db975.bindPopup(popup_7ada291ec7a4c7d5605d099fad738fa3)
+        ;
+
+        
+    
+    
+            var circle_marker_a58b6c690e0dfd470267ea4c5e5a15e9 = L.circleMarker(
+                [38.9293082279734, -77.03298601467988],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_d24881e65d34c2009baa7442e6152192 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d940c67330a4533d181e3d0be782149 = $(`<div id="html_4d940c67330a4533d181e3d0be782149" style="width: 100.0%; height: 100.0%;">Tienda: Target<br>Cluster: 1</div>`)[0];
+                popup_d24881e65d34c2009baa7442e6152192.setContent(html_4d940c67330a4533d181e3d0be782149);
+            
+        
+
+        circle_marker_a58b6c690e0dfd470267ea4c5e5a15e9.bindPopup(popup_d24881e65d34c2009baa7442e6152192)
+        ;
+
+        
+    
+    
+            var circle_marker_d1862540f7282585697c2cd43461b5c7 = L.circleMarker(
+                [38.9242151834871, -77.04099386279991],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_2d3dbb4fbf4ff763307751f6b3721d65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5bf11890db4f952e533da078bb28e5a1 = $(`<div id="html_5bf11890db4f952e533da078bb28e5a1" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 1</div>`)[0];
+                popup_2d3dbb4fbf4ff763307751f6b3721d65.setContent(html_5bf11890db4f952e533da078bb28e5a1);
+            
+        
+
+        circle_marker_d1862540f7282585697c2cd43461b5c7.bindPopup(popup_2d3dbb4fbf4ff763307751f6b3721d65)
+        ;
+
+        
+    
+    
+            var circle_marker_c1dffff90dd503a5b2d8702e1583cec7 = L.circleMarker(
+                [38.921847780356295, -76.99990690595715],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_2b2a8c848639cc3bc24da6cfb0f94310 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb7bd5e53b9540ec7cdc7fcd93513adb = $(`<div id="html_eb7bd5e53b9540ec7cdc7fcd93513adb" style="width: 100.0%; height: 100.0%;">Tienda: Save-A-Lot<br>Cluster: 0</div>`)[0];
+                popup_2b2a8c848639cc3bc24da6cfb0f94310.setContent(html_eb7bd5e53b9540ec7cdc7fcd93513adb);
+            
+        
+
+        circle_marker_c1dffff90dd503a5b2d8702e1583cec7.bindPopup(popup_2b2a8c848639cc3bc24da6cfb0f94310)
+        ;
+
+        
+    
+    
+            var circle_marker_16897a76c421a963537ad60ca87d5a45 = L.circleMarker(
+                [38.9218044722116, -77.04371096490623],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_d13bcce0f112b13879adf696d4230929 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53fcd7659ce62205a5192f1d4636a640 = $(`<div id="html_53fcd7659ce62205a5192f1d4636a640" style="width: 100.0%; height: 100.0%;">Tienda: Yes! Organic<br>Cluster: 1</div>`)[0];
+                popup_d13bcce0f112b13879adf696d4230929.setContent(html_53fcd7659ce62205a5192f1d4636a640);
+            
+        
+
+        circle_marker_16897a76c421a963537ad60ca87d5a45.bindPopup(popup_d13bcce0f112b13879adf696d4230929)
+        ;
+
+        
+    
+    
+            var circle_marker_aace1d1487714e40e54537dc91ebbe4d = L.circleMarker(
+                [38.92093428097332, -77.07161523313137],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_e6de4ba58e0a96778deb50f819874281 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40755fd8c8aa4359def207eb7308876e = $(`<div id="html_40755fd8c8aa4359def207eb7308876e" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 3</div>`)[0];
+                popup_e6de4ba58e0a96778deb50f819874281.setContent(html_40755fd8c8aa4359def207eb7308876e);
+            
+        
+
+        circle_marker_aace1d1487714e40e54537dc91ebbe4d.bindPopup(popup_e6de4ba58e0a96778deb50f819874281)
+        ;
+
+        
+    
+    
+            var circle_marker_c1442277878b7a338796f91d07071e9a = L.circleMarker(
+                [38.92085095656864, -76.95088115617462],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_8a12855833c7a0b5d14fddfceefb1e01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d735dba1164f3df5aced7e515355545c = $(`<div id="html_d735dba1164f3df5aced7e515355545c" style="width: 100.0%; height: 100.0%;">Tienda: Costco Wholesale<br>Cluster: 0</div>`)[0];
+                popup_8a12855833c7a0b5d14fddfceefb1e01.setContent(html_d735dba1164f3df5aced7e515355545c);
+            
+        
+
+        circle_marker_c1442277878b7a338796f91d07071e9a.bindPopup(popup_8a12855833c7a0b5d14fddfceefb1e01)
+        ;
+
+        
+    
+    
+            var circle_marker_2808cd100b655bd5ee787d96eaf0618c = L.circleMarker(
+                [38.920762105757646, -77.03208536793325],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_98788e4e1620dce36368dd3dc03d5e27 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80fc338d9313a196b05255bff477b415 = $(`<div id="html_80fc338d9313a196b05255bff477b415" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 1</div>`)[0];
+                popup_98788e4e1620dce36368dd3dc03d5e27.setContent(html_80fc338d9313a196b05255bff477b415);
+            
+        
+
+        circle_marker_2808cd100b655bd5ee787d96eaf0618c.bindPopup(popup_98788e4e1620dce36368dd3dc03d5e27)
+        ;
+
+        
+    
+    
+            var circle_marker_686dd7312616614dcbca5e756ff52f18 = L.circleMarker(
+                [38.92075605615908, -77.04354207691901],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_fb69cc1525b22b22cbbc1e45b150c1ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d70dfd3a2a7598c03d94f399e76f905f = $(`<div id="html_d70dfd3a2a7598c03d94f399e76f905f" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 1</div>`)[0];
+                popup_fb69cc1525b22b22cbbc1e45b150c1ec.setContent(html_d70dfd3a2a7598c03d94f399e76f905f);
+            
+        
+
+        circle_marker_686dd7312616614dcbca5e756ff52f18.bindPopup(popup_fb69cc1525b22b22cbbc1e45b150c1ec)
+        ;
+
+        
+    
+    
+            var circle_marker_42d7084726ffbe38dec5376eae809ac1 = L.circleMarker(
+                [38.91975734622245, -77.02486798416663],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_1dd35ab44da8ae201450895f1b1ab726 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f12c9f5b52110a7c92b963c75dcd52f7 = $(`<div id="html_f12c9f5b52110a7c92b963c75dcd52f7" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 1</div>`)[0];
+                popup_1dd35ab44da8ae201450895f1b1ab726.setContent(html_f12c9f5b52110a7c92b963c75dcd52f7);
+            
+        
+
+        circle_marker_42d7084726ffbe38dec5376eae809ac1.bindPopup(popup_1dd35ab44da8ae201450895f1b1ab726)
+        ;
+
+        
+    
+    
+            var circle_marker_896d5de5afa6c88a6cdfeef49671b862 = L.circleMarker(
+                [38.91850672736017, -77.03161975008753],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_eb100866777f03eb59ddf3a963fea733 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_744c3667afbe56d26177bc36da2de9c6 = $(`<div id="html_744c3667afbe56d26177bc36da2de9c6" style="width: 100.0%; height: 100.0%;">Tienda: Yes! Organic<br>Cluster: 1</div>`)[0];
+                popup_eb100866777f03eb59ddf3a963fea733.setContent(html_744c3667afbe56d26177bc36da2de9c6);
+            
+        
+
+        circle_marker_896d5de5afa6c88a6cdfeef49671b862.bindPopup(popup_eb100866777f03eb59ddf3a963fea733)
+        ;
+
+        
+    
+    
+            var circle_marker_c53e461d05ab081fa11e13850dde1944 = L.circleMarker(
+                [38.91744140841088, -77.09596212516874],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_aac6bb45a16bb597676b30f5200e19ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef9709e0de0d285ecdbb50d0787e2142 = $(`<div id="html_ef9709e0de0d285ecdbb50d0787e2142" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 3</div>`)[0];
+                popup_aac6bb45a16bb597676b30f5200e19ec.setContent(html_ef9709e0de0d285ecdbb50d0787e2142);
+            
+        
+
+        circle_marker_c53e461d05ab081fa11e13850dde1944.bindPopup(popup_aac6bb45a16bb597676b30f5200e19ec)
+        ;
+
+        
+    
+    
+            var circle_marker_28a19e3125f2b035883b14f795237078 = L.circleMarker(
+                [38.91731297728028, -77.06868826971429],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_ea55ac5e7b2a4977bb6fffe444fa8262 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29c153fb030be7db3390bfb050f2db7e = $(`<div id="html_29c153fb030be7db3390bfb050f2db7e" style="width: 100.0%; height: 100.0%;">Tienda: Trader Joe's<br>Cluster: 3</div>`)[0];
+                popup_ea55ac5e7b2a4977bb6fffe444fa8262.setContent(html_29c153fb030be7db3390bfb050f2db7e);
+            
+        
+
+        circle_marker_28a19e3125f2b035883b14f795237078.bindPopup(popup_ea55ac5e7b2a4977bb6fffe444fa8262)
+        ;
+
+        
+    
+    
+            var circle_marker_60f18156fc5b9aa0dc11b842bc2889f1 = L.circleMarker(
+                [38.91626798854291, -76.98201281403125],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_126872f78f8e3e3c0b4e8bba2bd768db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_315293c4b8c09a7bbec59b5d547f36a0 = $(`<div id="html_315293c4b8c09a7bbec59b5d547f36a0" style="width: 100.0%; height: 100.0%;">Tienda: Target <br>Cluster: 0</div>`)[0];
+                popup_126872f78f8e3e3c0b4e8bba2bd768db.setContent(html_315293c4b8c09a7bbec59b5d547f36a0);
+            
+        
+
+        circle_marker_60f18156fc5b9aa0dc11b842bc2889f1.bindPopup(popup_126872f78f8e3e3c0b4e8bba2bd768db)
+        ;
+
+        
+    
+    
+            var circle_marker_865f5bb138ac329369cbd03a2d0b7ec6 = L.circleMarker(
+                [38.91612588552247, -77.06756091263732],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_1c5eae045f7f5c76a8a12574349bff39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9acad0f401a576c55fb9616774bf27af = $(`<div id="html_9acad0f401a576c55fb9616774bf27af" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 3</div>`)[0];
+                popup_1c5eae045f7f5c76a8a12574349bff39.setContent(html_9acad0f401a576c55fb9616774bf27af);
+            
+        
+
+        circle_marker_865f5bb138ac329369cbd03a2d0b7ec6.bindPopup(popup_1c5eae045f7f5c76a8a12574349bff39)
+        ;
+
+        
+    
+    
+            var circle_marker_8ad6ebb23d2245c00c5e4b713e2b98e8 = L.circleMarker(
+                [38.916100881119824, -77.03224561287333],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_77568b00945b32907c29ca7348d7899c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5f41eda5f91c630bc268e3564695f2ba = $(`<div id="html_5f41eda5f91c630bc268e3564695f2ba" style="width: 100.0%; height: 100.0%;">Tienda: Trader Joe's<br>Cluster: 1</div>`)[0];
+                popup_77568b00945b32907c29ca7348d7899c.setContent(html_5f41eda5f91c630bc268e3564695f2ba);
+            
+        
+
+        circle_marker_8ad6ebb23d2245c00c5e4b713e2b98e8.bindPopup(popup_77568b00945b32907c29ca7348d7899c)
+        ;
+
+        
+    
+    
+            var circle_marker_e701863fe3f97ffa38a4247b06eca704 = L.circleMarker(
+                [38.915951668239096, -76.98359318635839],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_078f9285bd1a3db4cf8ffb291cd9bf08 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49b446bcc4a453f829ece45b7d6f4268 = $(`<div id="html_49b446bcc4a453f829ece45b7d6f4268" style="width: 100.0%; height: 100.0%;">Tienda: Mom's Organic Market<br>Cluster: 0</div>`)[0];
+                popup_078f9285bd1a3db4cf8ffb291cd9bf08.setContent(html_49b446bcc4a453f829ece45b7d6f4268);
+            
+        
+
+        circle_marker_e701863fe3f97ffa38a4247b06eca704.bindPopup(popup_078f9285bd1a3db4cf8ffb291cd9bf08)
+        ;
+
+        
+    
+    
+            var circle_marker_fd92a6b07d5019d791afd652d4adb555 = L.circleMarker(
+                [38.912057515959056, -77.03895582799446],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_127d917e62de5eb456b02d0a1cd2aec4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3437ebbee819a40f44b6bb7af31a888 = $(`<div id="html_d3437ebbee819a40f44b6bb7af31a888" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 1</div>`)[0];
+                popup_127d917e62de5eb456b02d0a1cd2aec4.setContent(html_d3437ebbee819a40f44b6bb7af31a888);
+            
+        
+
+        circle_marker_fd92a6b07d5019d791afd652d4adb555.bindPopup(popup_127d917e62de5eb456b02d0a1cd2aec4)
+        ;
+
+        
+    
+    
+            var circle_marker_3078afdef77d5f34415f9192fee5f250 = L.circleMarker(
+                [38.90949910711764, -77.03356774007037],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_9e26c82dea0206b400ede1d846962206 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a524f81fea7754ce19faa50c8c7630e = $(`<div id="html_2a524f81fea7754ce19faa50c8c7630e" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 1</div>`)[0];
+                popup_9e26c82dea0206b400ede1d846962206.setContent(html_2a524f81fea7754ce19faa50c8c7630e);
+            
+        
+
+        circle_marker_3078afdef77d5f34415f9192fee5f250.bindPopup(popup_9e26c82dea0206b400ede1d846962206)
+        ;
+
+        
+    
+    
+            var circle_marker_40c9468ef4082ce812ee69cc8b81b445 = L.circleMarker(
+                [38.90949013493613, -77.04836546433359],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_7d48d34c27f00f6f13e2775bf345e755 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d5cb7ee33cd3497f4d61c95cc08bdc1 = $(`<div id="html_8d5cb7ee33cd3497f4d61c95cc08bdc1" style="width: 100.0%; height: 100.0%;">Tienda: Metro Supermarket<br>Cluster: 1</div>`)[0];
+                popup_7d48d34c27f00f6f13e2775bf345e755.setContent(html_8d5cb7ee33cd3497f4d61c95cc08bdc1);
+            
+        
+
+        circle_marker_40c9468ef4082ce812ee69cc8b81b445.bindPopup(popup_7d48d34c27f00f6f13e2775bf345e755)
+        ;
+
+        
+    
+    
+            var circle_marker_30225123b171e9438e4b8f30d40357c5 = L.circleMarker(
+                [38.908770717071064, -77.02212530524505],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_29cbee195bf89aae7636f9cd817d763a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aea173468010ce389b91692db5d1c909 = $(`<div id="html_aea173468010ce389b91692db5d1c909" style="width: 100.0%; height: 100.0%;">Tienda: Giant<br>Cluster: 1</div>`)[0];
+                popup_29cbee195bf89aae7636f9cd817d763a.setContent(html_aea173468010ce389b91692db5d1c909);
+            
+        
+
+        circle_marker_30225123b171e9438e4b8f30d40357c5.bindPopup(popup_29cbee195bf89aae7636f9cd817d763a)
+        ;
+
+        
+    
+    
+            var circle_marker_f327b80f69408415daaf3108dd3ae7f9 = L.circleMarker(
+                [38.90746786181079, -77.00056757058081],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_b3d38149ed041abc3625f8891c4dfd13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_feea40bcbb839c891e6c51bcd836b500 = $(`<div id="html_feea40bcbb839c891e6c51bcd836b500" style="width: 100.0%; height: 100.0%;">Tienda: Trader Joe's<br>Cluster: 0</div>`)[0];
+                popup_b3d38149ed041abc3625f8891c4dfd13.setContent(html_feea40bcbb839c891e6c51bcd836b500);
+            
+        
+
+        circle_marker_f327b80f69408415daaf3108dd3ae7f9.bindPopup(popup_b3d38149ed041abc3625f8891c4dfd13)
+        ;
+
+        
+    
+    
+            var circle_marker_cb2124ef41470f4c3ea4cf615e180f3c = L.circleMarker(
+                [38.9066904312142, -77.04836333526447],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_107474308e6fe73e8a9fe95d1927e3ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_faff70ba2cdb569f60aa56480e63290f = $(`<div id="html_faff70ba2cdb569f60aa56480e63290f" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 1</div>`)[0];
+                popup_107474308e6fe73e8a9fe95d1927e3ca.setContent(html_faff70ba2cdb569f60aa56480e63290f);
+            
+        
+
+        circle_marker_cb2124ef41470f4c3ea4cf615e180f3c.bindPopup(popup_107474308e6fe73e8a9fe95d1927e3ca)
+        ;
+
+        
+    
+    
+            var circle_marker_b422faf59d329a8ecce5ecc9a0284079 = L.circleMarker(
+                [38.90602306491653, -77.0054945492568],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_15abbcacab5b9483de566082f2992a21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2132a6f71d89b2477b0f3edf9d8f968f = $(`<div id="html_2132a6f71d89b2477b0f3edf9d8f968f" style="width: 100.0%; height: 100.0%;">Tienda: Harris Teeter<br>Cluster: 0</div>`)[0];
+                popup_15abbcacab5b9483de566082f2992a21.setContent(html_2132a6f71d89b2477b0f3edf9d8f968f);
+            
+        
+
+        circle_marker_b422faf59d329a8ecce5ecc9a0284079.bindPopup(popup_15abbcacab5b9483de566082f2992a21)
+        ;
+
+        
+    
+    
+            var circle_marker_b99b68d1c3d160f716954a96b88ae45d = L.circleMarker(
+                [38.90546255831053, -77.00727113699224],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_0cd857c75298681ab0b8dcdc9e013c49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07154c3a3543886ad1af261dbc9de49a = $(`<div id="html_07154c3a3543886ad1af261dbc9de49a" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 0</div>`)[0];
+                popup_0cd857c75298681ab0b8dcdc9e013c49.setContent(html_07154c3a3543886ad1af261dbc9de49a);
+            
+        
+
+        circle_marker_b99b68d1c3d160f716954a96b88ae45d.bindPopup(popup_0cd857c75298681ab0b8dcdc9e013c49)
+        ;
+
+        
+    
+    
+            var circle_marker_21e2cfd637931a60757d4fe2da9d46a8 = L.circleMarker(
+                [38.905007945629904, -77.0290444232359],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_1b713c68259065431223780bcaaa6b7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3484014a108192d08927e62b2a2d858 = $(`<div id="html_f3484014a108192d08927e62b2a2d858" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 1</div>`)[0];
+                popup_1b713c68259065431223780bcaaa6b7c.setContent(html_f3484014a108192d08927e62b2a2d858);
+            
+        
+
+        circle_marker_21e2cfd637931a60757d4fe2da9d46a8.bindPopup(popup_1b713c68259065431223780bcaaa6b7c)
+        ;
+
+        
+    
+    
+            var circle_marker_7d874397bcc662b783d0e844fa8da8ba = L.circleMarker(
+                [38.90476755049143, -77.06515039926713],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_2e08b1ca45750dc50a06c982e1829f81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d8e3bdf48958584b096e317aa52de22 = $(`<div id="html_9d8e3bdf48958584b096e317aa52de22" style="width: 100.0%; height: 100.0%;">Tienda: Dean & DeLuca<br>Cluster: 3</div>`)[0];
+                popup_2e08b1ca45750dc50a06c982e1829f81.setContent(html_9d8e3bdf48958584b096e317aa52de22);
+            
+        
+
+        circle_marker_7d874397bcc662b783d0e844fa8da8ba.bindPopup(popup_2e08b1ca45750dc50a06c982e1829f81)
+        ;
+
+        
+    
+    
+            var circle_marker_d6829e4ae3d0c3f4ba86ae8b315da21f = L.circleMarker(
+                [38.904198954892756, -77.05301445799769],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_65bc734e7327ff2c48da4fe0c1c7c3e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed748955925712ac5a2bc036a675f9be = $(`<div id="html_ed748955925712ac5a2bc036a675f9be" style="width: 100.0%; height: 100.0%;">Tienda: Trader Joe's<br>Cluster: 1</div>`)[0];
+                popup_65bc734e7327ff2c48da4fe0c1c7c3e7.setContent(html_ed748955925712ac5a2bc036a675f9be);
+            
+        
+
+        circle_marker_d6829e4ae3d0c3f4ba86ae8b315da21f.bindPopup(popup_65bc734e7327ff2c48da4fe0c1c7c3e7)
+        ;
+
+        
+    
+    
+            var circle_marker_e293c1df3773dab17ac1518b7b12c69c = L.circleMarker(
+                [38.90156929061079, -76.97803182686681],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_011835af39354be3dab142d466e9e0fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_828ccd2e3622bcf07bc8910a271e18cd = $(`<div id="html_828ccd2e3622bcf07bc8910a271e18cd" style="width: 100.0%; height: 100.0%;">Tienda: Aldi<br>Cluster: 0</div>`)[0];
+                popup_011835af39354be3dab142d466e9e0fb.setContent(html_828ccd2e3622bcf07bc8910a271e18cd);
+            
+        
+
+        circle_marker_e293c1df3773dab17ac1518b7b12c69c.bindPopup(popup_011835af39354be3dab142d466e9e0fb)
+        ;
+
+        
+    
+    
+            var circle_marker_ef994442f0e6408152f156a2f4dd493b = L.circleMarker(
+                [38.90091857333817, -77.04906991376863],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_5d76cc7db32da2e2e6ec0cf47f7bc7ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0fa9cef8b9c1eb11e7c836e0327c44f = $(`<div id="html_f0fa9cef8b9c1eb11e7c836e0327c44f" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 1</div>`)[0];
+                popup_5d76cc7db32da2e2e6ec0cf47f7bc7ee.setContent(html_f0fa9cef8b9c1eb11e7c836e0327c44f);
+            
+        
+
+        circle_marker_ef994442f0e6408152f156a2f4dd493b.bindPopup(popup_5d76cc7db32da2e2e6ec0cf47f7bc7ee)
+        ;
+
+        
+    
+    
+            var circle_marker_c23dcd3522da2d795f8f8132dbbba8bc = L.circleMarker(
+                [38.900575082088764, -76.97977231662443],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_bed04f5130ae0553a317cc257df4a2d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1f7de4b1aaeea86ae7a3b004bfe267d = $(`<div id="html_c1f7de4b1aaeea86ae7a3b004bfe267d" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 0</div>`)[0];
+                popup_bed04f5130ae0553a317cc257df4a2d7.setContent(html_c1f7de4b1aaeea86ae7a3b004bfe267d);
+            
+        
+
+        circle_marker_c23dcd3522da2d795f8f8132dbbba8bc.bindPopup(popup_bed04f5130ae0553a317cc257df4a2d7)
+        ;
+
+        
+    
+    
+            var circle_marker_8a99fbbdedd8558e6182fedde6055722 = L.circleMarker(
+                [38.9004378222694, -77.00164702126357],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_b53d581b54b54f3fde0668c11d3f4dad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_275c77e10ed3d68000fa375317fac467 = $(`<div id="html_275c77e10ed3d68000fa375317fac467" style="width: 100.0%; height: 100.0%;">Tienda: Giant<br>Cluster: 2</div>`)[0];
+                popup_b53d581b54b54f3fde0668c11d3f4dad.setContent(html_275c77e10ed3d68000fa375317fac467);
+            
+        
+
+        circle_marker_8a99fbbdedd8558e6182fedde6055722.bindPopup(popup_b53d581b54b54f3fde0668c11d3f4dad)
+        ;
+
+        
+    
+    
+            var circle_marker_31d6aee3ec15eb9161cb5dbc2c5ab2d7 = L.circleMarker(
+                [38.90040433820318, -77.01198706322644],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_89b9c2289a65e621ed55ab5c90a83f2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_305faa2c7f4d038d60a05ef348d3dd1c = $(`<div id="html_305faa2c7f4d038d60a05ef348d3dd1c" style="width: 100.0%; height: 100.0%;">Tienda: Walmart Supercenter<br>Cluster: 2</div>`)[0];
+                popup_89b9c2289a65e621ed55ab5c90a83f2f.setContent(html_305faa2c7f4d038d60a05ef348d3dd1c);
+            
+        
+
+        circle_marker_31d6aee3ec15eb9161cb5dbc2c5ab2d7.bindPopup(popup_89b9c2289a65e621ed55ab5c90a83f2f)
+        ;
+
+        
+    
+    
+            var circle_marker_fb3c497039d6c81e7a7e22cfb4e2f0d7 = L.circleMarker(
+                [38.90040448832144, -76.99814738644127],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_dc11e379ea9edd9ad8b2d79ca6e4818a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05c241c5d30d1e5ad8665ea854eb0852 = $(`<div id="html_05c241c5d30d1e5ad8665ea854eb0852" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 2</div>`)[0];
+                popup_dc11e379ea9edd9ad8b2d79ca6e4818a.setContent(html_05c241c5d30d1e5ad8665ea854eb0852);
+            
+        
+
+        circle_marker_fb3c497039d6c81e7a7e22cfb4e2f0d7.bindPopup(popup_dc11e379ea9edd9ad8b2d79ca6e4818a)
+        ;
+
+        
+    
+    
+            var circle_marker_6fffe4d6a87c18c0feb2037f2e4a71c6 = L.circleMarker(
+                [38.89653430411963, -77.05114371697834],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_2febfb69eb209896e300306c2f609b56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3515989437441ed875543f34fc914f04 = $(`<div id="html_3515989437441ed875543f34fc914f04" style="width: 100.0%; height: 100.0%;">Tienda: Market at Columbia Plaza<br>Cluster: 1</div>`)[0];
+                popup_2febfb69eb209896e300306c2f609b56.setContent(html_3515989437441ed875543f34fc914f04);
+            
+        
+
+        circle_marker_6fffe4d6a87c18c0feb2037f2e4a71c6.bindPopup(popup_2febfb69eb209896e300306c2f609b56)
+        ;
+
+        
+    
+    
+            var circle_marker_5dfe4262f90fe744014ffdfa535cc7a7 = L.circleMarker(
+                [38.88474156067011, -76.9955259196549],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_8c10e0d5520a49828acefc64ef2fa4fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd5a9c70ab0328d49ae092a89ab99914 = $(`<div id="html_dd5a9c70ab0328d49ae092a89ab99914" style="width: 100.0%; height: 100.0%;">Tienda: Trader Joe's<br>Cluster: 2</div>`)[0];
+                popup_8c10e0d5520a49828acefc64ef2fa4fd.setContent(html_dd5a9c70ab0328d49ae092a89ab99914);
+            
+        
+
+        circle_marker_5dfe4262f90fe744014ffdfa535cc7a7.bindPopup(popup_8c10e0d5520a49828acefc64ef2fa4fd)
+        ;
+
+        
+    
+    
+            var circle_marker_b01a8686f4f9bf01b0d1461bada00d2f = L.circleMarker(
+                [38.883549062855515, -76.98655150803029],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_7021ef8dd4fa1611b3961e05946ac0d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c8972671de8e3ee44db95b29c1e91e35 = $(`<div id="html_c8972671de8e3ee44db95b29c1e91e35" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 2</div>`)[0];
+                popup_7021ef8dd4fa1611b3961e05946ac0d2.setContent(html_c8972671de8e3ee44db95b29c1e91e35);
+            
+        
+
+        circle_marker_b01a8686f4f9bf01b0d1461bada00d2f.bindPopup(popup_7021ef8dd4fa1611b3961e05946ac0d2)
+        ;
+
+        
+    
+    
+            var circle_marker_478fdb2128b5fb5ca13e83182a6c5484 = L.circleMarker(
+                [38.88339026661768, -76.99466355031815],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_ef269bad3adbf32a8e05030edefeb54c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6575be25173a67343f4dd78d32ed488 = $(`<div id="html_f6575be25173a67343f4dd78d32ed488" style="width: 100.0%; height: 100.0%;">Tienda: Yes! Organic<br>Cluster: 2</div>`)[0];
+                popup_ef269bad3adbf32a8e05030edefeb54c.setContent(html_f6575be25173a67343f4dd78d32ed488);
+            
+        
+
+        circle_marker_478fdb2128b5fb5ca13e83182a6c5484.bindPopup(popup_ef269bad3adbf32a8e05030edefeb54c)
+        ;
+
+        
+    
+    
+            var circle_marker_b39e617354206ef0846f67dc1fdb82d9 = L.circleMarker(
+                [38.88028537177093, -77.00471301493634],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_9d56bd7f0cfa29e1615a68850cd0f9f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96c4c72475527ea8cd6bac6b61b68157 = $(`<div id="html_96c4c72475527ea8cd6bac6b61b68157" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 2</div>`)[0];
+                popup_9d56bd7f0cfa29e1615a68850cd0f9f2.setContent(html_96c4c72475527ea8cd6bac6b61b68157);
+            
+        
+
+        circle_marker_b39e617354206ef0846f67dc1fdb82d9.bindPopup(popup_9d56bd7f0cfa29e1615a68850cd0f9f2)
+        ;
+
+        
+    
+    
+            var circle_marker_d8283292bc3cdcff96c0240a705ac613 = L.circleMarker(
+                [38.88020966142363, -76.98662497531038],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_f6b128cc76bad542d73d3d6ce60e915f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9f092d8a2012614c5c6e0a973f0a915 = $(`<div id="html_e9f092d8a2012614c5c6e0a973f0a915" style="width: 100.0%; height: 100.0%;">Tienda: Harris Teeter<br>Cluster: 2</div>`)[0];
+                popup_f6b128cc76bad542d73d3d6ce60e915f.setContent(html_e9f092d8a2012614c5c6e0a973f0a915);
+            
+        
+
+        circle_marker_d8283292bc3cdcff96c0240a705ac613.bindPopup(popup_f6b128cc76bad542d73d3d6ce60e915f)
+        ;
+
+        
+    
+    
+            var circle_marker_0f670939858dff4eb5d00502ed22a8c9 = L.circleMarker(
+                [38.87762150469108, -77.0171618053436],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_b63582754bffe77d570960f5286b920d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_290e25de710a156eb49361b6c319279b = $(`<div id="html_290e25de710a156eb49361b6c319279b" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 2</div>`)[0];
+                popup_b63582754bffe77d570960f5286b920d.setContent(html_290e25de710a156eb49361b6c319279b);
+            
+        
+
+        circle_marker_0f670939858dff4eb5d00502ed22a8c9.bindPopup(popup_b63582754bffe77d570960f5286b920d)
+        ;
+
+        
+    
+    
+            var circle_marker_bce7b09ab3515cf54496d45c2a547cb3 = L.circleMarker(
+                [38.87622430239724, -77.00009655130434],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_82689da0f99f2382801bdb6ad3a528e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_805a53748e3a20a5219c418dcf28f90b = $(`<div id="html_805a53748e3a20a5219c418dcf28f90b" style="width: 100.0%; height: 100.0%;">Tienda: Harris Teeter<br>Cluster: 2</div>`)[0];
+                popup_82689da0f99f2382801bdb6ad3a528e3.setContent(html_805a53748e3a20a5219c418dcf28f90b);
+            
+        
+
+        circle_marker_bce7b09ab3515cf54496d45c2a547cb3.bindPopup(popup_82689da0f99f2382801bdb6ad3a528e3)
+        ;
+
+        
+    
+    
+            var circle_marker_ec9726bc352a350b2e0ef233d3a7682e = L.circleMarker(
+                [38.859032219035676, -76.96667322313847],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_4ac5b8b093ea499a3614d8d37e44be12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afe18dc9cdb7026453484c2ee3659e98 = $(`<div id="html_afe18dc9cdb7026453484c2ee3659e98" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 2</div>`)[0];
+                popup_4ac5b8b093ea499a3614d8d37e44be12.setContent(html_afe18dc9cdb7026453484c2ee3659e98);
+            
+        
+
+        circle_marker_ec9726bc352a350b2e0ef233d3a7682e.bindPopup(popup_4ac5b8b093ea499a3614d8d37e44be12)
+        ;
+
+        
+    
+    
+            var circle_marker_5bf4a132eb58c69c637905fbebdc2873 = L.circleMarker(
+                [38.84494948017701, -76.98099933099753],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_d688be9bccf34d535fefec3feadebd99 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_151a2aa2921c5c275cde5e2396224842 = $(`<div id="html_151a2aa2921c5c275cde5e2396224842" style="width: 100.0%; height: 100.0%;">Tienda: Giant<br>Cluster: 2</div>`)[0];
+                popup_d688be9bccf34d535fefec3feadebd99.setContent(html_151a2aa2921c5c275cde5e2396224842);
+            
+        
+
+        circle_marker_5bf4a132eb58c69c637905fbebdc2873.bindPopup(popup_d688be9bccf34d535fefec3feadebd99)
+        ;
+
+        
+    
+    
+            var circle_marker_e663f27d9d836f7f96028c71ab768f19 = L.circleMarker(
+                [38.96952840268439, -77.02655061039647],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_174df18a824d2141a9e328d8a2c2ebec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83a8824c641704840965a8c0dc8b898c = $(`<div id="html_83a8824c641704840965a8c0dc8b898c" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 4</div>`)[0];
+                popup_174df18a824d2141a9e328d8a2c2ebec.setContent(html_83a8824c641704840965a8c0dc8b898c);
+            
+        
+
+        circle_marker_e663f27d9d836f7f96028c71ab768f19.bindPopup(popup_174df18a824d2141a9e328d8a2c2ebec)
+        ;
+
+        
+    
+    
+            var circle_marker_6318864f7ebc11f3d03e7ad064468c67 = L.circleMarker(
+                [38.95234016155874, -77.08246449753963],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_caa4a20339eaec45d3e86ea16161bf84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9d5f94578b1a22f06cbff06c4277fef = $(`<div id="html_e9d5f94578b1a22f06cbff06c4277fef" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 3</div>`)[0];
+                popup_caa4a20339eaec45d3e86ea16161bf84.setContent(html_e9d5f94578b1a22f06cbff06c4277fef);
+            
+        
+
+        circle_marker_6318864f7ebc11f3d03e7ad064468c67.bindPopup(popup_caa4a20339eaec45d3e86ea16161bf84)
+        ;
+
+        
+    
+    
+            var circle_marker_343983acd139e12e90935df109a3dc62 = L.circleMarker(
+                [38.93845637077938, -77.02485883166267],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_7928726271c8d61f49fb55f60af19ea6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03e6a6c5f21db3e8eb42928ea01de3e2 = $(`<div id="html_03e6a6c5f21db3e8eb42928ea01de3e2" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 1</div>`)[0];
+                popup_7928726271c8d61f49fb55f60af19ea6.setContent(html_03e6a6c5f21db3e8eb42928ea01de3e2);
+            
+        
+
+        circle_marker_343983acd139e12e90935df109a3dc62.bindPopup(popup_7928726271c8d61f49fb55f60af19ea6)
+        ;
+
+        
+    
+    
+            var circle_marker_e49ad93a5bed42bbf90f16eb0ea25572 = L.circleMarker(
+                [38.93094342714376, -77.03854438909195],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_a8422105e4c0a0d97a06ea661e1a2ae9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d1d4cf1a73f0e9c7cb4e618fd9555e4 = $(`<div id="html_0d1d4cf1a73f0e9c7cb4e618fd9555e4" style="width: 100.0%; height: 100.0%;">Tienda: BestWorld Supermarket<br>Cluster: 1</div>`)[0];
+                popup_a8422105e4c0a0d97a06ea661e1a2ae9.setContent(html_0d1d4cf1a73f0e9c7cb4e618fd9555e4);
+            
+        
+
+        circle_marker_e49ad93a5bed42bbf90f16eb0ea25572.bindPopup(popup_a8422105e4c0a0d97a06ea661e1a2ae9)
+        ;
+
+        
+    
+    
+            var circle_marker_57e0e965f0aad4686cb63f4d9a326b0f = L.circleMarker(
+                [38.92198694131714, -77.03844186238213],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_7caedfc8ca8e605403150cee2488d07c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41cf2c0193ed45fd76560cb922806e54 = $(`<div id="html_41cf2c0193ed45fd76560cb922806e54" style="width: 100.0%; height: 100.0%;">Tienda: Harris Teeter<br>Cluster: 1</div>`)[0];
+                popup_7caedfc8ca8e605403150cee2488d07c.setContent(html_41cf2c0193ed45fd76560cb922806e54);
+            
+        
+
+        circle_marker_57e0e965f0aad4686cb63f4d9a326b0f.bindPopup(popup_7caedfc8ca8e605403150cee2488d07c)
+        ;
+
+        
+    
+    
+            var circle_marker_1f79ece6b68dcebcc4a8bf15ffbc6352 = L.circleMarker(
+                [38.919229805772105, -76.9924309344828],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_79d067c0e01d3620593c08598984ecaa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67db58b322bfd0b7f530e898e07c9efb = $(`<div id="html_67db58b322bfd0b7f530e898e07c9efb" style="width: 100.0%; height: 100.0%;">Tienda: Giant<br>Cluster: 0</div>`)[0];
+                popup_79d067c0e01d3620593c08598984ecaa.setContent(html_67db58b322bfd0b7f530e898e07c9efb);
+            
+        
+
+        circle_marker_1f79ece6b68dcebcc4a8bf15ffbc6352.bindPopup(popup_79d067c0e01d3620593c08598984ecaa)
+        ;
+
+        
+    
+    
+            var circle_marker_ceb96d67850deb0724021ef510f765dc = L.circleMarker(
+                [38.914284831313076, -77.0452000177074],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_76467738ad9bf69a19e20cba188187ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b72991d1f4b693ba0e2b5658dd7a39a = $(`<div id="html_0b72991d1f4b693ba0e2b5658dd7a39a" style="width: 100.0%; height: 100.0%;">Tienda: Dawson's Market<br>Cluster: 1</div>`)[0];
+                popup_76467738ad9bf69a19e20cba188187ac.setContent(html_0b72991d1f4b693ba0e2b5658dd7a39a);
+            
+        
+
+        circle_marker_ceb96d67850deb0724021ef510f765dc.bindPopup(popup_76467738ad9bf69a19e20cba188187ac)
+        ;
+
+        
+    
+    
+            var circle_marker_b8adef0fdc7c37285b886f53f36882a2 = L.circleMarker(
+                [38.90679819583192, -77.0266923576239],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_1fec502c137b848b14fe90d866b34369 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17f27bc9305ed8c5149c35e112114b9a = $(`<div id="html_17f27bc9305ed8c5149c35e112114b9a" style="width: 100.0%; height: 100.0%;">Tienda: Capitol Super Market<br>Cluster: 1</div>`)[0];
+                popup_1fec502c137b848b14fe90d866b34369.setContent(html_17f27bc9305ed8c5149c35e112114b9a);
+            
+        
+
+        circle_marker_b8adef0fdc7c37285b886f53f36882a2.bindPopup(popup_1fec502c137b848b14fe90d866b34369)
+        ;
+
+        
+    
+    
+            var circle_marker_a4441654455791854870b3d22c78f3b4 = L.circleMarker(
+                [38.90349680089168, -77.01835490587573],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_4532928d2e20bc50e0a0f6bed64f3c28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fec5a69505fd1f7dd493f1fb87471b6 = $(`<div id="html_4fec5a69505fd1f7dd493f1fb87471b6" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 1</div>`)[0];
+                popup_4532928d2e20bc50e0a0f6bed64f3c28.setContent(html_4fec5a69505fd1f7dd493f1fb87471b6);
+            
+        
+
+        circle_marker_a4441654455791854870b3d22c78f3b4.bindPopup(popup_4532928d2e20bc50e0a0f6bed64f3c28)
+        ;
+
+        
+    
+    
+            var circle_marker_fa7ec2e0721ed7f4a5ca0f18e3f35ccc = L.circleMarker(
+                [38.893139781622146, -76.94745719705952],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_5627b56ea2a25b210a98e13a6dbb7e34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a39438da009a97ee9b79fb25ce2530c2 = $(`<div id="html_a39438da009a97ee9b79fb25ce2530c2" style="width: 100.0%; height: 100.0%;">Tienda: Safeway<br>Cluster: 0</div>`)[0];
+                popup_5627b56ea2a25b210a98e13a6dbb7e34.setContent(html_a39438da009a97ee9b79fb25ce2530c2);
+            
+        
+
+        circle_marker_fa7ec2e0721ed7f4a5ca0f18e3f35ccc.bindPopup(popup_5627b56ea2a25b210a98e13a6dbb7e34)
+        ;
+
+        
+    
+    
+            var circle_marker_52ea88f6561abadea7577f95d85072ca = L.circleMarker(
+                [38.87413333646308, -76.97274786739935],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_22da45e95b86a161262e005cef3808cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4974907ae2e0a827dd334011766fa19f = $(`<div id="html_4974907ae2e0a827dd334011766fa19f" style="width: 100.0%; height: 100.0%;">Tienda: Yes! Organic<br>Cluster: 2</div>`)[0];
+                popup_22da45e95b86a161262e005cef3808cb.setContent(html_4974907ae2e0a827dd334011766fa19f);
+            
+        
+
+        circle_marker_52ea88f6561abadea7577f95d85072ca.bindPopup(popup_22da45e95b86a161262e005cef3808cb)
+        ;
+
+        
+    
+    
+            var circle_marker_a8f5e402fdfb5558585a8b271f4c5acb = L.circleMarker(
+                [38.940451145019885, -77.07726641003441],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_d205150fcb21c252d30c56a36f6def3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0cb73cd282691a1ec103ac3140c99fa = $(`<div id="html_b0cb73cd282691a1ec103ac3140c99fa" style="width: 100.0%; height: 100.0%;">Tienda: Wegmans<br>Cluster: 3</div>`)[0];
+                popup_d205150fcb21c252d30c56a36f6def3f.setContent(html_b0cb73cd282691a1ec103ac3140c99fa);
+            
+        
+
+        circle_marker_a8f5e402fdfb5558585a8b271f4c5acb.bindPopup(popup_d205150fcb21c252d30c56a36f6def3f)
+        ;
+
+        
+    
+    
+            var circle_marker_b91bb55a976bdc5d26e1a3d182884ae0 = L.circleMarker(
+                [38.86176558894161, -76.96740108339792],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_9f0115877b5fcee470a9b1ac4665b2b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e14aaffad5cf3cc7eb1023be77a38d01 = $(`<div id="html_e14aaffad5cf3cc7eb1023be77a38d01" style="width: 100.0%; height: 100.0%;">Tienda: Lidl<br>Cluster: 2</div>`)[0];
+                popup_9f0115877b5fcee470a9b1ac4665b2b6.setContent(html_e14aaffad5cf3cc7eb1023be77a38d01);
+            
+        
+
+        circle_marker_b91bb55a976bdc5d26e1a3d182884ae0.bindPopup(popup_9f0115877b5fcee470a9b1ac4665b2b6)
+        ;
+
+        
+    
+    
+            var circle_marker_a0c030660f34146f0ac4f02224f85928 = L.circleMarker(
+                [38.83120451966467, -77.00808213858393],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_cef1a2a7dd2ab289c021d0ae11f47044 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9724380e7275f54a63706db6d710887d = $(`<div id="html_9724380e7275f54a63706db6d710887d" style="width: 100.0%; height: 100.0%;">Tienda: Good Food Markets<br>Cluster: 2</div>`)[0];
+                popup_cef1a2a7dd2ab289c021d0ae11f47044.setContent(html_9724380e7275f54a63706db6d710887d);
+            
+        
+
+        circle_marker_a0c030660f34146f0ac4f02224f85928.bindPopup(popup_cef1a2a7dd2ab289c021d0ae11f47044)
+        ;
+
+        
+    
+    
+            var circle_marker_f4325289d0acc8f639d1901728f3f3f4 = L.circleMarker(
+                [38.90953496387368, -77.0553401792372],
+                {"bubblingMouseEvents": true, "color": "#F58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F58231", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_a77de155c96abcb3132d7b34a33da272 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b833d8190de23f97b1159a2f56f441ec = $(`<div id="html_b833d8190de23f97b1159a2f56f441ec" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 3</div>`)[0];
+                popup_a77de155c96abcb3132d7b34a33da272.setContent(html_b833d8190de23f97b1159a2f56f441ec);
+            
+        
+
+        circle_marker_f4325289d0acc8f639d1901728f3f3f4.bindPopup(popup_a77de155c96abcb3132d7b34a33da272)
+        ;
+
+        
+    
+    
+            var circle_marker_21daba57c365ba0076b72078666cde19 = L.circleMarker(
+                [38.97610115429368, -77.02816620326477],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_eb5d4382aaada36c8e9bb460baf217f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_716e1211ddf54dfb258f939ecdd78ec4 = $(`<div id="html_716e1211ddf54dfb258f939ecdd78ec4" style="width: 100.0%; height: 100.0%;">Tienda: Whole Foods Market<br>Cluster: 4</div>`)[0];
+                popup_eb5d4382aaada36c8e9bb460baf217f3.setContent(html_716e1211ddf54dfb258f939ecdd78ec4);
+            
+        
+
+        circle_marker_21daba57c365ba0076b72078666cde19.bindPopup(popup_eb5d4382aaada36c8e9bb460baf217f3)
+        ;
+
+        
+    
+    
+            var circle_marker_83997b3902fe378488203df7f5612f4c = L.circleMarker(
+                [38.9293082279734, -77.03298601467988],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_ed595c73c965c5aeddff860fccc571d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b916858d71d8f7a33a2bbf4f959829e1 = $(`<div id="html_b916858d71d8f7a33a2bbf4f959829e1" style="width: 100.0%; height: 100.0%;">Tienda: Lidl<br>Cluster: 1</div>`)[0];
+                popup_ed595c73c965c5aeddff860fccc571d1.setContent(html_b916858d71d8f7a33a2bbf4f959829e1);
+            
+        
+
+        circle_marker_83997b3902fe378488203df7f5612f4c.bindPopup(popup_ed595c73c965c5aeddff860fccc571d1)
+        ;
+
+        
+    
+    
+            var circle_marker_21b89ba58e9bab851b1ce99bad498be0 = L.circleMarker(
+                [38.913209703255745, -77.03174182533907],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_8d67a47dec100596fed80d71cf81dcbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29453f15920ec87496378c1413abc8a1 = $(`<div id="html_29453f15920ec87496378c1413abc8a1" style="width: 100.0%; height: 100.0%;">Tienda: AmazonFresh<br>Cluster: 1</div>`)[0];
+                popup_8d67a47dec100596fed80d71cf81dcbe.setContent(html_29453f15920ec87496378c1413abc8a1);
+            
+        
+
+        circle_marker_21b89ba58e9bab851b1ce99bad498be0.bindPopup(popup_8d67a47dec100596fed80d71cf81dcbe)
+        ;
+
+        
+    
+    
+            var circle_marker_3c86dde9c578ac689cea15c897b44ffa = L.circleMarker(
+                [38.90708611298733, -77.02372205751965],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_f97a92492fb9350bff63de1ae01038e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e43af0614521793d34ee86138305bd5 = $(`<div id="html_9e43af0614521793d34ee86138305bd5" style="width: 100.0%; height: 100.0%;">Tienda: Union Kitchen Grocery<br>Cluster: 1</div>`)[0];
+                popup_f97a92492fb9350bff63de1ae01038e5.setContent(html_9e43af0614521793d34ee86138305bd5);
+            
+        
+
+        circle_marker_3c86dde9c578ac689cea15c897b44ffa.bindPopup(popup_f97a92492fb9350bff63de1ae01038e5)
+        ;
+
+        
+    
+    
+            var circle_marker_0c0bec2a06de2edbfa649628df1945a4 = L.circleMarker(
+                [38.8828727388499, -76.9947534873476],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_79f3c39c6c111d7564b993b05936f914 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5adff9c9bdd933ee3dcc07fe9ccfec0 = $(`<div id="html_e5adff9c9bdd933ee3dcc07fe9ccfec0" style="width: 100.0%; height: 100.0%;">Tienda: Union Kitchen Grocery<br>Cluster: 2</div>`)[0];
+                popup_79f3c39c6c111d7564b993b05936f914.setContent(html_e5adff9c9bdd933ee3dcc07fe9ccfec0);
+            
+        
+
+        circle_marker_0c0bec2a06de2edbfa649628df1945a4.bindPopup(popup_79f3c39c6c111d7564b993b05936f914)
+        ;
+
+        
+    
+    
+            var circle_marker_d009a78becd5cd1d0c8c9d8cea71654a = L.circleMarker(
+                [38.912005027447265, -77.00400185770731],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_267cf2906f89c4623eeacba801299524 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ceed8dc626d07be18ef67c2db34c7d9 = $(`<div id="html_8ceed8dc626d07be18ef67c2db34c7d9" style="width: 100.0%; height: 100.0%;">Tienda: Union Kitchen Grocery<br>Cluster: 0</div>`)[0];
+                popup_267cf2906f89c4623eeacba801299524.setContent(html_8ceed8dc626d07be18ef67c2db34c7d9);
+            
+        
+
+        circle_marker_d009a78becd5cd1d0c8c9d8cea71654a.bindPopup(popup_267cf2906f89c4623eeacba801299524)
+        ;
+
+        
+    
+    
+            var circle_marker_2745b40791061851ec32573cbbcd6f9b = L.circleMarker(
+                [38.8972029100673, -77.00221180589779],
+                {"bubblingMouseEvents": true, "color": "#4363D8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363D8", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_cd11b64797552c259b43a6a089381e07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a12c38c1d4c89a16515691b45de2147 = $(`<div id="html_6a12c38c1d4c89a16515691b45de2147" style="width: 100.0%; height: 100.0%;">Tienda: Union Kitchen Grocery<br>Cluster: 2</div>`)[0];
+                popup_cd11b64797552c259b43a6a089381e07.setContent(html_6a12c38c1d4c89a16515691b45de2147);
+            
+        
+
+        circle_marker_2745b40791061851ec32573cbbcd6f9b.bindPopup(popup_cd11b64797552c259b43a6a089381e07)
+        ;
+
+        
+    
+    
+            var circle_marker_fe0b9887f24dbadca506a12fdf3753d3 = L.circleMarker(
+                [38.954535735345786, -76.9997257446131],
+                {"bubblingMouseEvents": true, "color": "#911EB4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911EB4", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_38f5b518ac68167d4b57b130766e07ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab9a6e154d33c1a00584442bfb19d6b8 = $(`<div id="html_ab9a6e154d33c1a00584442bfb19d6b8" style="width: 100.0%; height: 100.0%;">Tienda: Aldi<br>Cluster: 4</div>`)[0];
+                popup_38f5b518ac68167d4b57b130766e07ce.setContent(html_ab9a6e154d33c1a00584442bfb19d6b8);
+            
+        
+
+        circle_marker_fe0b9887f24dbadca506a12fdf3753d3.bindPopup(popup_38f5b518ac68167d4b57b130766e07ce)
+        ;
+
+        
+    
+    
+            var circle_marker_5e0d3c32fc50a82c9573e03743b768a5 = L.circleMarker(
+                [38.930102183481345, -77.03814039244843],
+                {"bubblingMouseEvents": true, "color": "#3CB44B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3CB44B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_21ca8ef918bb0ee85f3994dc69292536 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28487a88857f88c263c621d77a5fa8ba = $(`<div id="html_28487a88857f88c263c621d77a5fa8ba" style="width: 100.0%; height: 100.0%;">Tienda: Streets Market<br>Cluster: 1</div>`)[0];
+                popup_21ca8ef918bb0ee85f3994dc69292536.setContent(html_28487a88857f88c263c621d77a5fa8ba);
+            
+        
+
+        circle_marker_5e0d3c32fc50a82c9573e03743b768a5.bindPopup(popup_21ca8ef918bb0ee85f3994dc69292536)
+        ;
+
+        
+    
+    
+            var circle_marker_fc99c3b05f5275bd4e0d2848c5559cb5 = L.circleMarker(
+                [38.93213727601643, -76.99587125545985],
+                {"bubblingMouseEvents": true, "color": "#E6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E6194B", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+        var popup_f21c79733d96d862c863112e2977798f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a02c2a16916de6e14f29e64d9f7b694c = $(`<div id="html_a02c2a16916de6e14f29e64d9f7b694c" style="width: 100.0%; height: 100.0%;">Tienda: Trader Joe's<br>Cluster: 0</div>`)[0];
+                popup_f21c79733d96d862c863112e2977798f.setContent(html_a02c2a16916de6e14f29e64d9f7b694c);
+            
+        
+
+        circle_marker_fc99c3b05f5275bd4e0d2848c5559cb5.bindPopup(popup_f21c79733d96d862c863112e2977798f)
+        ;
+
+        
+    
+    
+            var marker_b0e51fb5b1fc6bb41e2a59dfaf2697f8 = L.marker(
+                [38.915704218841285, -76.98637400436161],
+                {
+}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+            var icon_cbf20edda7c7eb0a731f89cdb8579299 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "#E6194B",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_628e08ee621853b495942be85ea4c752 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1cbf02887ee37c77ed8e9a9ae81e63c2 = $(`<div id="html_1cbf02887ee37c77ed8e9a9ae81e63c2" style="width: 100.0%; height: 100.0%;"><b>HUB ÓPTIMO 0</b></div>`)[0];
+                popup_628e08ee621853b495942be85ea4c752.setContent(html_1cbf02887ee37c77ed8e9a9ae81e63c2);
+            
+        
+
+        marker_b0e51fb5b1fc6bb41e2a59dfaf2697f8.bindPopup(popup_628e08ee621853b495942be85ea4c752)
+        ;
+
+        
+    
+    
+                marker_b0e51fb5b1fc6bb41e2a59dfaf2697f8.setIcon(icon_cbf20edda7c7eb0a731f89cdb8579299);
+            
+    
+            var marker_859f4db2503b9889865ccc50aa8cabf7 = L.marker(
+                [38.920314236875974, -77.03504203417415],
+                {
+}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+            var icon_3663992c801fe5abafa53f0223d14992 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "#3CB44B",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f6894d3cffa65c0909215d262ebc8f65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eaf29fa7bbbcdd6c770212ca3feb22fc = $(`<div id="html_eaf29fa7bbbcdd6c770212ca3feb22fc" style="width: 100.0%; height: 100.0%;"><b>HUB ÓPTIMO 1</b></div>`)[0];
+                popup_f6894d3cffa65c0909215d262ebc8f65.setContent(html_eaf29fa7bbbcdd6c770212ca3feb22fc);
+            
+        
+
+        marker_859f4db2503b9889865ccc50aa8cabf7.bindPopup(popup_f6894d3cffa65c0909215d262ebc8f65)
+        ;
+
+        
+    
+    
+                marker_859f4db2503b9889865ccc50aa8cabf7.setIcon(icon_3663992c801fe5abafa53f0223d14992);
+            
+    
+            var marker_f6ceb093ed3537bf37904e3018e5b15b = L.marker(
+                [38.8828825937604, -76.99476311292433],
+                {
+}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+            var icon_c6e8d785f80f8b13366e914349ae0447 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "#4363D8",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6665208e87422d6f97f57a3faa907b4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c6114f121156241c87e59548f4d8cf2 = $(`<div id="html_5c6114f121156241c87e59548f4d8cf2" style="width: 100.0%; height: 100.0%;"><b>HUB ÓPTIMO 2</b></div>`)[0];
+                popup_6665208e87422d6f97f57a3faa907b4b.setContent(html_5c6114f121156241c87e59548f4d8cf2);
+            
+        
+
+        marker_f6ceb093ed3537bf37904e3018e5b15b.bindPopup(popup_6665208e87422d6f97f57a3faa907b4b)
+        ;
+
+        
+    
+    
+                marker_f6ceb093ed3537bf37904e3018e5b15b.setIcon(icon_c6e8d785f80f8b13366e914349ae0447);
+            
+    
+            var marker_bc8ce57a629ab7f17f641e81d855ae4e = L.marker(
+                [38.92636348231213, -77.06716030578335],
+                {
+}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+            var icon_e3b94fef163a98e781dcd52ac4ba271c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "#F58231",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8bac1f8b607a872ab6cd50bc673ba781 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d287c7896f31e78950ada5e6c2a76146 = $(`<div id="html_d287c7896f31e78950ada5e6c2a76146" style="width: 100.0%; height: 100.0%;"><b>HUB ÓPTIMO 3</b></div>`)[0];
+                popup_8bac1f8b607a872ab6cd50bc673ba781.setContent(html_d287c7896f31e78950ada5e6c2a76146);
+            
+        
+
+        marker_bc8ce57a629ab7f17f641e81d855ae4e.bindPopup(popup_8bac1f8b607a872ab6cd50bc673ba781)
+        ;
+
+        
+    
+    
+                marker_bc8ce57a629ab7f17f641e81d855ae4e.setIcon(icon_e3b94fef163a98e781dcd52ac4ba271c);
+            
+    
+            var marker_4f0571696e68d1cb95c69918be65b55d = L.marker(
+                [38.968241368218145, -77.02603560576478],
+                {
+}
+            ).addTo(map_d1e55d5adcb7417390fd9090c0da04cf);
+        
+    
+            var icon_a224c9ef9d7bce328e65248f8f4482c5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "#911EB4",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4dc0d266fafdedb8546a84903d99c866 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_287596b45df706b83d59c84fe11a1569 = $(`<div id="html_287596b45df706b83d59c84fe11a1569" style="width: 100.0%; height: 100.0%;"><b>HUB ÓPTIMO 4</b></div>`)[0];
+                popup_4dc0d266fafdedb8546a84903d99c866.setContent(html_287596b45df706b83d59c84fe11a1569);
+            
+        
+
+        marker_4f0571696e68d1cb95c69918be65b55d.bindPopup(popup_4dc0d266fafdedb8546a84903d99c866)
+        ;
+
+        
+    
+    
+                marker_4f0571696e68d1cb95c69918be65b55d.setIcon(icon_a224c9ef9d7bce328e65248f8f4482c5);
+            
+</script>
+</html>
